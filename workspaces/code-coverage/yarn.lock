@@ -1533,7 +1533,7 @@ __metadata:
     express-promise-router: "npm:^4.1.0"
     knex: "npm:^3.0.0"
     supertest: "npm:^7.0.0"
-    uuid: "npm:^9.0.0"
+    uuid: "npm:^11.0.0"
     xml2js: "npm:^0.6.0"
     yn: "npm:^4.0.0"
   languageName: unknown
