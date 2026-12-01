@@ -2794,7 +2794,7 @@ __metadata:
     p-limit: "npm:^3.1.0"
     semver: "npm:^7.5.3"
     supertest: "npm:^7.0.0"
-    uuid: "npm:^9.0.0"
+    uuid: "npm:^11.0.0"
     wait-for-expect: "npm:^3.0.2"
     yn: "npm:^4.0.0"
   languageName: unknown

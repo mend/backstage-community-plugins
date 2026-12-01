@@ -1620,7 +1620,7 @@ __metadata:
     luxon: "npm:^3.0.0"
     node-fetch: "npm:^2.6.7"
     supertest: "npm:^7.0.0"
-    uuid: "npm:^9.0.0"
+    uuid: "npm:^11.0.0"
     yn: "npm:^4.0.0"
   languageName: unknown
   linkType: soft
